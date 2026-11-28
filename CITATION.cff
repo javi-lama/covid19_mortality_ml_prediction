@@ -7,8 +7,8 @@ authors:
 title: "COVID-19 Mortality Prediction using Explainable Machine Learning"
 version: 1.0.0
 date-released: 2026-06-03
-url: "https://github.com/javi-lama/covid19-mortality-ml-prediction"
-repository-code: "https://github.com/javi-lama/covid19-mortality-ml-prediction"
+url: "https://github.com/javi-lama/covid19_mortality_ml_prediction"
+repository-code: "https://github.com/javi-lama/covid19_mortality_ml_prediction"
 keywords:
   - covid-19
   - machine-learning
