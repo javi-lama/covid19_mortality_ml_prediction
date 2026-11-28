@@ -1,6 +1,5 @@
 # ==== 01. SAMPLE SIZE CALCULATION ====
-
-# Using pmsampsize library (Rilet et al.) to determine the number of observations required for the developed prognostic model.
+# Purpose: Using pmsampsize library (Rilet et al.) to determine the number of observations required for the developed prognostic model.
 
 # We will use the following parameters:
 # - Prevalece of the outcome: 45.5%
