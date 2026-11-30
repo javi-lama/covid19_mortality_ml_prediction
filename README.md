@@ -10,7 +10,7 @@ This repository contains the complete analytical pipeline for predicting COVID-1
 ## Directory Structure
 
 ```
-covid19_mortality_ml_prediction/
+covid19mortality-ml-prediction/
 ├── data/                  ← Data directory (raw data is gitignored)
 │   └── processed/         ← Aggregated, non-sensitive summary output CSVs
 ├── scripts/               ← Numbered, execution-ordered analysis pipeline
@@ -105,6 +105,6 @@ If you use this code or model in your research, please cite it using the metadat
   author = {Lama Agurto, Javier A.},
   title = {{COVID-19 Mortality Prediction using Explainable Machine Learning}},
   year = {2026},
-  url = {https://github.com/javi-lama/covid19_mortality_ml_prediction}
+  url = {https://github.com/javi-lama/covid19mortality-ml-prediction}
 }
 ```
