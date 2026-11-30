@@ -1,6 +1,9 @@
 # ==== 02. DATA CLEANING ====
 # Purpose: Clean raw clinical dataset, handle obvious out-of-range values, and format variables for preprocessing.
 
+# The CSV is UTF-8 with accented column names, which are misread in other locales:
+if (!l10n_info()[["UTF-8"]]) Sys.setlocale("LC_CTYPE", "en_US.UTF-8")
+
 # Defining df_raw:
 df_raw <- read.csv("data/raw_database_covid19mortality.csv")
 
